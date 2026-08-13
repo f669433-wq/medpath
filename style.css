@@ -1,0 +1,88 @@
+
+  body{
+    background-color: #EA7B7B;
+  }
+  *{
+    color:#FFEAD3;
+    text-align: center;
+
+    
+  }
+  .hi{
+    color:#D25353;
+    font-family: "Sacramento", cursive;
+    font-size: 10rem;
+    text-align: center;
+
+  }
+  h1, h2, h3{
+    font-family: "Bebas Neue", serif;
+    text-shadow: 3px 3px 5px #9E3B3B;
+
+  }
+  h1:hover, h2:hover, h3:hover, p:hover, a:hover{
+   
+    text-shadow: 3px 3px 5px #9E3B3B;
+  }
+
+  p, a, button{
+    font-family: "Poppins", sans-serif;
+    text-shadow: 3px 3px 5px #9E3B3B;
+  }
+  header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 10px;
+    
+  }
+  nav{
+    display: flex;
+    gap: 30px;
+  }
+  nav a{
+    text-decoration: none;
+  }
+  .career-container{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap: 20px;
+   width:800px;
+   align-items: center;
+   margin: 0 auto;
+  }
+  
+  
+  .career-card{
+    padding: 20px;
+    border-style: hidden;
+    border-radius: 10px;
+    background-color:#9E3B3B;
+    
+  }
+  .career-card:hover{    
+    font-size: 1.2rem;
+    text-shadow: 3px 3px 5px #9E3B3B;
+    box-shadow: 5px 5px 10px #832020;
+    
+  }
+  .pd{
+    display:inline-block;
+    background-color: #9E3B3B;
+    border-style: hidden;
+    border-radius: 10px;
+    padding: 10px;
+    
+  }
+  .pd:hover{
+    box-shadow: 5px 5px 10px white;
+  }
+  .ps:hover{
+    text-shadow: 5px 5px 7px #9E3B3B;;
+  }
+  button{
+    background-color: #832020;
+    border-style: hidden;
+    border-radius: 7px;
+    
+  }
